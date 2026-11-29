@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://beko2210.github.io/global-audience-pulse/sitemap.xml
+Sitemap: https://beko2210.github.io/ordo/sitemap.xml
